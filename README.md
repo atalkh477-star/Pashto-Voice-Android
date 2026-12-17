@@ -16,3 +16,7 @@ Do not ask users to download the original multi-speaker checkpoint. Convert and 
 ## App identity
 - Name: پښتو غږ / Pashto Voice
 - Platform: Android
+
+
+## Build status
+Java and Kotlin compilation targets are aligned to JVM 17. GitHub Actions builds the Android debug APK on each push to the main branch.
